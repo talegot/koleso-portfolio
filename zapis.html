@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Запись на шиномонтаж · Колесо, Новосибирск</title>
+<meta name="description" content="Онлайн-запись в шиномонтаж «Колесо» в Новосибирске: выберите услугу, радиус колёс и удобное время. Цену подтвердим до приезда.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2711%27 fill=%27none%27 stroke=%27%23f2a93b%27 stroke-width=%276%27/%3E%3C/svg%3E">
+<style>
+  :root {
+    --canvas: #0b0d11; --surface: #141821;
+    --ink: #f1ede4; --soft: #9d9a92; --accent: #f2a93b; --accent-ink: #16110a;
+    --hair: rgb(241 237 228 / .14);
+    --font-display: "Unbounded", "Arial Black", system-ui, sans-serif;
+    --font-text: "Manrope", "Segoe UI", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { background: var(--canvas); }
+  body { margin: 0; color: var(--ink); font-family: var(--font-text); font-size: 1rem; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+  a:hover { color: var(--accent); }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 0 24px; }
+
+  .top { border-bottom: 1px solid var(--hair); background: rgb(11 13 17 / .92); }
+  .top__in { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; flex-wrap: wrap; padding-block: 8px; }
+  .top__mark { font-family: var(--font-display); font-weight: 700; font-size: .95rem; text-decoration: none; display: inline-flex; align-items: center; gap: .6em; }
+  .top__mark i { width: 1em; height: 1em; border-radius: 50%; border: .24em solid var(--accent); display: inline-block; flex: none; }
+  .top__back { font-size: .95rem; color: var(--soft); text-decoration: none; display: inline-flex; align-items: center; gap: .4em; min-height: 44px; }
+
+  main { padding: clamp(2rem, 5vw, 3.5rem) 0 0; }
+  h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.5rem, 1.15rem + 1.8vw, 2.2rem); line-height: 1.2; margin: 0 0 .75rem; letter-spacing: -.01em; }
+  .lead { color: var(--soft); margin: 0 0 1.75rem; max-width: 54ch; }
+
+  .card { background: var(--surface); border-radius: 16px; padding: clamp(1.25rem, 3vw, 2rem); box-shadow: 0 14px 40px rgb(4 6 12 / .35); }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+  .field { display: grid; gap: .4rem; }
+  .field--full { grid-column: 1 / -1; }
+  label { font-size: .92rem; font-weight: 600; }
+  label .opt { color: var(--soft); font-weight: 400; }
+  input[type="text"], input[type="tel"], select, textarea {
+    width: 100%; font: inherit; font-size: 1rem; color: var(--ink); background: var(--canvas);
+    border: 1px solid var(--hair); border-radius: 12px; padding: .75rem .9rem; min-height: 48px;
+    transition: border-color .2s, box-shadow .2s;
+  }
+  textarea { min-height: 90px; resize: vertical; }
+  select option { background: var(--surface); color: var(--ink); }
+  input::placeholder, textarea::placeholder { color: #6e6b64; }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgb(242 169 59 / .2); }
+  .field.is-error input, .field.is-error textarea, .field.is-error select { border-color: #e06c5a; box-shadow: 0 0 0 3px rgb(224 108 90 / .18); }
+  .err { font-size: .85rem; color: #f09180; min-height: 1.05em; }
+
+  .seg { display: flex; gap: .5rem; flex-wrap: wrap; }
+  .seg label { position: relative; display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; padding: .35rem .85rem; border-radius: 999px; background: var(--canvas); border: 1px solid var(--hair); cursor: pointer; font-weight: 400; font-size: .9rem; }
+  .seg input { position: absolute; opacity: 0; pointer-events: none; }
+  .seg label:has(input:checked) { background: rgb(242 169 59 / .18); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+
+  .consent { display: flex; align-items: flex-start; gap: .65rem; margin-top: 1.25rem; font-size: .88rem; color: var(--soft); cursor: pointer; }
+  .consent input { width: 1.2rem; height: 1.2rem; margin-top: .15em; accent-color: var(--accent); flex: none; }
+  .consent a { color: var(--soft); }
+
+  .send { width: 100%; display: inline-flex; align-items: center; justify-content: center; min-height: 54px; margin-top: 1.25rem; padding: .8rem 1rem; border: 0; border-radius: 999px; font: inherit; font-size: 1rem; font-weight: 700; cursor: pointer; background: var(--accent); color: var(--accent-ink); transition: filter .2s, transform .2s; }
+  .send:hover { filter: brightness(1.06); color: var(--accent-ink); }
+  .send:active { transform: scale(.98); }
+
+  .status { margin: .8rem 0 0; font-size: .92rem; color: var(--accent); font-weight: 600; min-height: 1.2em; }
+  .status.is-bad { color: #f09180; }
+
+  .mini { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem 1.4rem; margin: 1.75rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--hair); font-size: .95rem; color: var(--soft); }
+  .mini b { display: block; font-size: .76rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); font-weight: 600; margin-bottom: .15em; }
+  .mini a { color: var(--ink); }
+
+  footer { margin-top: 2.5rem; border-top: 1px solid var(--hair); padding: 1.25rem 0 2.5rem; color: var(--soft); font-size: .9rem; }
+  footer a { color: var(--soft); }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 0 20px; }
+    .row { grid-template-columns: 1fr; }
+    .mini { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top__in">
+    <a class="top__mark" href="index.html"><i aria-hidden="true"></i>Колесо</a>
+    <a class="top__back" href="index.html"><span aria-hidden="true">←</span> На главную</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h1>Запись к своему времени</h1>
+    <p class="lead">Выберите услугу и окно. Это демонстрационная форма: текст заявки собирается у вас в браузере и никуда не отправляется.</p>
+
+    <form class="card" id="zayavka" novalidate>
+      <div class="row">
+        <div class="field" id="f-name">
+          <label for="name">Как к вам обращаться</label>
+          <input type="text" id="name" name="name" placeholder="Имя" autocomplete="given-name">
+          <span class="err" aria-live="polite"></span>
+        </div>
+        <div class="field" id="f-phone">
+          <label for="phone">Телефон</label>
+          <input type="tel" id="phone" name="phone" placeholder="+7 ..." autocomplete="tel" inputmode="tel">
+          <span class="err" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field field--full" id="f-service">
+          <label for="service">Услуга</label>
+          <select id="service" name="service">
+            <option value="Сезонная переобувка комплекта">Сезонная переобувка комплекта · от 1800 ₽</option>
+            <option value="Комплект уже на дисках">Комплект уже на дисках · от 1400 ₽</option>
+            <option value="Балансировка колёс">Балансировка колёс · от 300 ₽</option>
+            <option value="Ремонт прокола">Ремонт прокола · от 500 ₽</option>
+            <option value="Правка дисков">Правка дисков · от 1000 ₽</option>
+            <option value="Сезонное хранение">Сезонное хранение комплекта · 2000 ₽</option>
+          </select>
+          <span class="err" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label>Радиус колёс</label>
+          <div class="seg">
+            <label><input type="radio" name="rim" value="R13–R15" checked> R13–15</label>
+            <label><input type="radio" name="rim" value="R16–R18"> R16–18</label>
+            <label><input type="radio" name="rim" value="R19–R22"> R19–22</label>
+          </div>
+        </div>
+        <div class="field">
+          <label for="time">Когда удобно</label>
+          <select id="time" name="time">
+            <option value="Сегодня после 18:00">Сегодня после 18:00</option>
+            <option value="Завтра утром" selected>Завтра утром (08:00–12:00)</option>
+            <option value="Завтра днём">Завтра днём (12:00–17:00)</option>
+            <option value="Завтра вечером">Завтра вечером (после 17:00)</option>
+            <option value="В выходные">В выходные</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field field--full">
+          <label for="note">Комментарий <span class="opt">– необязательно</span></label>
+          <textarea id="note" name="note" placeholder="Например: run-flat, нужно обучить датчики TPMS, оставить зимний комплект на хранение"></textarea>
+        </div>
+      </div>
+
+      <label class="consent">
+        <input type="checkbox" id="agree" checked>
+        <span>Согласен(на) на обработку персональных данных в соответствии с <a href="politika.html">политикой обработки персональных данных</a></span>
+      </label>
+
+      <button type="button" class="send" data-send>Собрать заявку</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+
+      <div class="mini">
+        <span><b>Часы работы</b>ежедневно 08:00 – 22:00</span>
+        <span><b>Адрес</b>ул. Демакова, 12, Новосибирск</span>
+        <span><b>Телефон</b><a href="tel:+73830000000">+7 (383) 000-00-00</a></span>
+        <span><b>Гарантия</b>на ремонт прокола – 12 месяцев</span>
+      </div>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Колесо · Новосибирск · демо-версия для портфолио · </span><a href="politika.html">политика обработки персональных данных</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var form = document.getElementById('zayavka');
+  var status = document.getElementById('status');
+
+  function val(id) { return (document.getElementById(id).value || '').trim(); }
+
+  function buildText() {
+    var rim = form.querySelector('input[name="rim"]:checked');
+    var lines = ['Здравствуйте! Хочу записаться в шиномонтаж «Колесо».'];
+    lines.push('Имя: ' + val('name'));
+    lines.push('Телефон: ' + val('phone'));
+    lines.push('Услуга: ' + val('service'));
+    lines.push('Радиус: ' + (rim ? rim.value : ''));
+    lines.push('Когда удобно: ' + val('time'));
+    if (val('note')) lines.push('Комментарий: ' + val('note'));
+    return lines.join('\n');
+  }
+
+  function setError(fieldId, msg) {
+    var box = document.getElementById(fieldId);
+    var err = box.querySelector('.err');
+    box.classList.toggle('is-error', !!msg);
+    err.textContent = msg || '';
+    return !msg;
+  }
+
+  form.querySelectorAll('input, select, textarea').forEach(function (el) {
+    el.addEventListener('input', function () {
+      var box = el.closest('.field');
+      if (box && box.classList.contains('is-error')) setError(box.id, '');
+      if (status.textContent) status.textContent = '';
+    });
+  });
+
+  document.querySelector('[data-send]').addEventListener('click', function () {
+    var ok = true;
+    ok = setError('f-name', val('name') ? '' : 'Напишите, как к вам обращаться') && ok;
+    ok = setError('f-phone', val('phone').length >= 7 ? '' : 'Оставьте номер телефона для подтверждения') && ok;
+    if (!ok) {
+      status.textContent = 'Заполните имя и телефон.';
+      status.classList.add('is-bad');
+      var first = document.querySelector('.field.is-error input');
+      if (first) first.focus();
+      return;
+    }
+    if (!document.getElementById('agree').checked) {
+      status.textContent = 'Отметьте согласие с политикой обработки данных.';
+      status.classList.add('is-bad');
+      return;
+    }
+    copyText(buildText());
+    status.classList.remove('is-bad');
+    status.textContent = 'Это демо: заявка никуда не уходит. В рабочей версии текст копируется и открывается чат с администратором.';
+  });
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
+    }
+    return Promise.resolve(legacyCopy(text));
+  }
+
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    return true;
+  }
+})();
+</script>
+
+</body>
+</html>
