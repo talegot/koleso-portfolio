@@ -65,16 +65,10 @@
     right: calc(var(--r) - var(--w) * .12); bottom: calc(var(--b) + var(--w) * .02);
     border-radius: 50%; background: radial-gradient(ellipse at center, rgb(0 0 0 / .6), rgb(0 0 0 / .25) 50%, transparent 72%);
     filter: blur(14px); }
-  .hero__copy .v-display { font-size: clamp(2rem, 1.4rem + 2.5vw, 3.4rem); line-height: 1.04; }
+  .hero__copy .v-display { font-size: clamp(2.3rem, 1.5rem + 3.4vw, 4.1rem); line-height: 1.0; }
   .hero__floor { position: absolute; inset: auto 0 0 0; height: 34%; z-index: 2; pointer-events: none;
     background: linear-gradient(to top, var(--v-canvas) 0%, rgb(11 13 17 / .6) 45%, transparent 100%); }
-  .hero__copy { bottom: clamp(2.5rem, 7vh, 5rem); max-width: min(38rem, 88vw); }
-  @media (min-width: 861px) and (max-height: 820px) {
-    .hero__copy { bottom: 2rem; }
-    .hero__copy .v-display { font-size: clamp(1.8rem, 1.3rem + 2.1vw, 2.8rem); }
-    .hero__copy .v-lede { margin-top: var(--v-4); font-size: var(--v-t-base); }
-    .hero__cta { margin-top: var(--v-5); }
-  }
+  .hero__copy { bottom: clamp(4rem, 14vh, 10rem); max-width: min(42rem, 88vw); }
   .hero__copy .v-lede { margin-top: var(--v-5); color: var(--v-ink); opacity: .9; }
   .hero__cta { display: flex; flex-wrap: wrap; gap: var(--v-3); margin-top: var(--v-6); }
   .hero__note { position: absolute; z-index: 3; right: var(--v-gutter); top: clamp(5rem, 14vh, 9rem); text-align: right; display: grid; gap: .3em; }
