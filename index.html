@@ -5,12 +5,12 @@
 <meta name="robots" content="noindex, nofollow" data-publish>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Колесо · шиномонтаж к своему времени</title>
-<meta name="description" content="Шиномонтаж на ул. Демакова, 12, в Новосибирске: запись заранее, переобувка за 30 минут, балансировка в стоимости, легковые и кроссоверы до R22, сезонное хранение.">
+<meta name="description" content="Шиномонтаж на ул. Демакова, 12, в Красноярске: запись заранее, переобувка за 30 минут, балансировка в стоимости, легковые и кроссоверы до R22, сезонное хранение.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Колесо">
-<meta property="og:title" content="Шиномонтаж в Новосибирске по записи – переобуем за 30 минут">
-<meta property="og:description" content="Шиномонтаж на ул. Демакова, 12, в Новосибирске: записываетесь заранее, цену знаете до приезда, балансировка уже в стоимости.">
+<meta property="og:title" content="Шиномонтаж в Красноярске по записи – переобуем за 30 минут">
+<meta property="og:description" content="Шиномонтаж на ул. Демакова, 12, в Красноярске: записываетесь заранее, цену знаете до приезда, балансировка уже в стоимости.">
 <meta property="og:image" content="assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -65,10 +65,16 @@
     right: calc(var(--r) - var(--w) * .12); bottom: calc(var(--b) + var(--w) * .02);
     border-radius: 50%; background: radial-gradient(ellipse at center, rgb(0 0 0 / .6), rgb(0 0 0 / .25) 50%, transparent 72%);
     filter: blur(14px); }
-  .hero__copy .v-display { font-size: var(--v-t-3xl); line-height: .98; }
+  .hero__copy .v-display { font-size: clamp(2rem, 1.4rem + 2.5vw, 3.4rem); line-height: 1.04; }
   .hero__floor { position: absolute; inset: auto 0 0 0; height: 34%; z-index: 2; pointer-events: none;
     background: linear-gradient(to top, var(--v-canvas) 0%, rgb(11 13 17 / .6) 45%, transparent 100%); }
-  .hero__copy { bottom: clamp(4rem, 14vh, 10rem); max-width: min(42rem, 88vw); }
+  .hero__copy { bottom: clamp(2.5rem, 7vh, 5rem); max-width: min(38rem, 88vw); }
+  @media (min-width: 861px) and (max-height: 820px) {
+    .hero__copy { bottom: 2rem; }
+    .hero__copy .v-display { font-size: clamp(1.8rem, 1.3rem + 2.1vw, 2.8rem); }
+    .hero__copy .v-lede { margin-top: var(--v-4); font-size: var(--v-t-base); }
+    .hero__cta { margin-top: var(--v-5); }
+  }
   .hero__copy .v-lede { margin-top: var(--v-5); color: var(--v-ink); opacity: .9; }
   .hero__cta { display: flex; flex-wrap: wrap; gap: var(--v-3); margin-top: var(--v-6); }
   .hero__note { position: absolute; z-index: 3; right: var(--v-gutter); top: clamp(5rem, 14vh, 9rem); text-align: right; display: grid; gap: .3em; }
@@ -268,7 +274,7 @@
         </div>
 
         <div class="v-copy v-copy--lead hero__copy" data-v-cue="0 0.82 0">
-          <h1 class="v-display v-display--xl" data-v-kinetic="lines">Шиномонтаж в Новосибирске по записи – переобуем за 30 минут</h1>
+          <h1 class="v-display v-display--xl" data-v-kinetic="lines">Шиномонтаж в Красноярске по записи – переобуем за 30 минут</h1>
           <p class="v-lede">К своему времени, на ул. Демакова, 12: записываетесь заранее, цену знаете до приезда, балансировка уже в стоимости.</p>
           <div class="hero__cta">
             <a class="v-btn" href="#zapis">Записаться</a>
@@ -439,14 +445,14 @@
           </div>
           <div class="close__meta" data-v-in data-v-stagger="60">
             <a class="close__tel" href="tel:+73830000000">+7 (383) 000-00-00</a>
-            <span><b>ул. Демакова, 12</b>, Новосибирск</span>
+            <span><b>ул. Демакова, 12</b>, Красноярск</span>
             <span>Каждый день 08:00 – 22:00, без выходных</span>
             <span class="close__slot">Ближайшее свободное окно: <b>завтра 10:30</b></span>
             <span>Отвечаем в мессенджере в рабочие часы</span>
           </div>
         </div>
         <footer class="foot">
-          <span>Колесо · Новосибирск</span>
+          <span>Колесо · Красноярск</span>
           <span>ООО «Колесо» · ИНН 0000000000</span>
           <span>Шиномонтаж, балансировка, ремонт проколов, хранение</span>
           <a href="politika.html" style="text-decoration: underline; text-underline-offset: .2em;">Политика обработки персональных данных</a>
